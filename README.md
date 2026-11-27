@@ -1,5 +1,3 @@
-[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/I2I8ZPRJ)
-
 # ContactFetcher
 An app to read all contacts with emails and mobile numbers. It also supports multiple emails and mobile numbers.
 
@@ -52,3 +50,15 @@ in onRequestPermissionsResult() method
 ```
 
 This library is highly inspired by **RXContacts :**  https://github.com/UlrichRaab/rx-contacts
+
+## Support
+
+<a href="https://raghavsatyadev.github.io/donate/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raghavsatyadev.github.io/donate/card-dark.png">
+    <img src="https://raghavsatyadev.github.io/donate/card-light.png" width="720" alt="Support my work: pay with UPI to satyadev@goaxb">
+  </picture>
+</a>
+
+Click the card to pay, or copy the UPI ID: `satyadev@goaxb`
+<!-- Add when the profile is live: [GitHub Sponsors](https://github.com/sponsors/raghavsatyadev) -->
