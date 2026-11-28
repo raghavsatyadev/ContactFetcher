@@ -55,11 +55,12 @@ This library is highly inspired by **RXContacts :**  https://github.com/UlrichRa
 
 <div align="center">
 
-My apps and code are free. If one helps you, you can chip in.
-
-<img src="https://raghavsatyadev.github.io/donate/upi-qr.png" width="220" alt="UPI QR code for satyadev@goaxb">
-
-**Scan with any UPI app, or copy the UPI ID below**
+<a href="https://raghavsatyadev.github.io/donate/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raghavsatyadev.github.io/donate/card-dark.png">
+    <img src="https://raghavsatyadev.github.io/donate/card-light.png" width="720" alt="Support my work: scan the QR or copy the UPI ID satyadev@goaxb">
+  </picture>
+</a>
 
 </div>
 
