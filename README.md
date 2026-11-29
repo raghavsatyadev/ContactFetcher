@@ -1,55 +1,54 @@
-# ContactFetcher
-An app to read all contacts with emails and mobile numbers. It also supports multiple emails and mobile numbers.
+<div align="center">
 
-**Current version:**  <a href='https://bintray.com/raghavsatyadev/Maven/ContactFetcher/_latestVersion'><img src='https://api.bintray.com/packages/raghavsatyadev/Maven/ContactFetcher/images/download.svg'></a>
+# 📇 ContactFetcher
 
-# Setup
-To use this library your minSdkVersion must be >= 16.
+**A lightweight Android library for reading device contacts — including multiple phone numbers and email addresses per contact.**
 
-In the build.gradle of your app module add:
+[![Platform](https://img.shields.io/badge/Platform-Android%20(API%2016%2B)-0f766e?style=flat-square)](#usage)
+[![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](LICENSE)
 
-```gradle
-    dependencies {
-        implementation 'com.rocky.contactfetcher:contactfetcher:x.x.x'
+</div>
+
+---
+
+## What It Does
+
+- Fetches every contact on the device with their names, all phone numbers, and all email addresses in one callback-based call.
+- Handles runtime contact permission prompts cleanly without boilerplate.
+
+## Usage
+
+```java
+ContactFetcher.getContacts(this, new ContactListener<Contact>() {
+    @Override
+    public void onNext(Contact contact) {
+        // Add contact to your list
     }
-```
-
-# Example
-
-```java
-
-    ContactFetcher.getContacts(this, new ContactListener<Contact>() {
-          @Override
-          public void onNext(Contact contact) {
-              // add contacts to list
-          }
-
-          @Override
-            public void onError(Throwable error) {
-              // log the error
-          }
-
-          @Override
-          public void onComplete() {
-             // process complete
-          }
-      });
-
-```
-
-in onRequestPermissionsResult() method
-
-```java
 
     @Override
-    public void onRequestPermissionsResult(int requestCode, @NonNull String[] permissions,
-                                           @NonNull int[] grantResults) {
-        ContactFetcher.resolvePermissionResult(this, requestCode, permissions, grantResults);
+    public void onError(Throwable error) {
+        // Handle error
     }
 
+    @Override
+    public void onComplete() {
+        // Done loading contacts
+    }
+});
 ```
 
-This library is highly inspired by **RXContacts :**  https://github.com/UlrichRaab/rx-contacts
+Forward the permission result from your Activity:
+
+```java
+@Override
+public void onRequestPermissionsResult(int requestCode, @NonNull String[] permissions, @NonNull int[] grantResults) {
+    ContactFetcher.resolvePermissionResult(this, requestCode, permissions, grantResults);
+}
+```
+
+Inspired by [UlrichRaab/rx-contacts](https://github.com/UlrichRaab/rx-contacts).
+
+---
 
 ## Support
 
@@ -75,3 +74,7 @@ Outside India:
 [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor_on-GitHub-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/raghavsatyadev)
 
 </div>
+
+## License
+
+Licensed under the [MIT License](LICENSE).
